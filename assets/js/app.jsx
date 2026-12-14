@@ -127,7 +127,7 @@ function Hero() {
 
         <div className="reveal mt-24 pt-8 border-t border-line flex flex-col md:flex-row items-start md:items-end justify-between gap-6" style={{ transitionDelay: '0.7s' }}>
           <div className="flex items-baseline gap-12">
-            <Stat n="09" label="Selected Works" />
+            <Stat n="10" label="Selected Works" />
             <Stat n="02" label="App Released" />
             <Stat n="02" label="Awards" />
           </div>
@@ -242,7 +242,31 @@ function Skills() {
 function Work({ onOpen }) {
   const projects = [
     {
-      n: '01', year: '2026.09',
+      n: '01', year: '2026—',
+      title: '터치 키오스크 신규 구축', en: 'Touch Kiosks',
+      kind: '회사 · 영인터내셔널 · 신규 구축',
+      live: true,
+      desc: '자사 터치 키오스크 신규 제품 3종의 프론트엔드를 신규 구축했습니다. 화면 UI 개발부터 기기 제어 클라이언트(결제·프린터 등 하드웨어)와의 연동, 하드웨어 사양 검토, 실제 출력물 확인까지 end-to-end로 참여했습니다. (제품명·브랜드·고객사는 비공개)',
+      stack: ['React', 'TypeScript', 'Touch UI', '하드웨어 연동', '결제·프린터 연동'],
+      links: [],
+      cover: 'touch',
+      highlights: [
+        '자사 터치 키오스크 신규 제품 3종 프론트엔드 신규 구축 (제품명·고객사 비공개)',
+        '화면 UI 개발 + 기기 제어 클라이언트(결제·프린터 등 하드웨어)와 연동',
+        '하드웨어 사양 검토부터 실제 출력물(인쇄) 확인까지 end-to-end 참여',
+        '굿즈 자판기 키오스크: UI 개발 및 클라이언트 연동 완료',
+        '슬로건 키오스크: 개발 완료 후 오프라인 팝업 현장에 적용·운영',
+        '인화 키오스크: 프론트 개발 + 하드웨어 출력 검증 진행 (출시 전·비공개)',
+      ],
+      features: [
+        { title: '프론트엔드 신규 구축', desc: '터치 키오스크 3종의 화면 UI를 처음부터 설계·개발' },
+        { title: '클라이언트·하드웨어 연동', desc: '결제·프린터 등 기기 제어 클라이언트와 연동, 하드웨어 사양 검토 및 출력물 확인' },
+        { title: '굿즈 자판기', desc: 'UI 개발부터 클라이언트 연동까지 완료' },
+        { title: '슬로건 키오스크', desc: '개발 완료 후 오프라인 팝업 현장에 적용·운영' },
+      ],
+    },
+    {
+      n: '02', year: '2026.09',
       title: '오늘제주바당', en: 'Today Jeju Badang',
       kind: '팀 · 2인 프론트엔드 · 한국관광공사 공모전',
       live: true,
@@ -277,7 +301,7 @@ function Work({ onOpen }) {
       ],
     },
     {
-      n: '02', year: '2025—',
+      n: '03', year: '2025—',
       title: '사내 그룹웨어', en: 'Groupware',
       kind: '회사 · 영인터내셔널 · AI 페어 코딩',
       live: true,
@@ -302,7 +326,7 @@ function Work({ onOpen }) {
       ],
     },
     {
-      n: '03', year: '2025—',
+      n: '04', year: '2025—',
       title: 'DID 편성표 관리', en: 'Daiso Signage Manager',
       kind: '회사 · 영인터내셔널',
       live: true,
@@ -325,7 +349,7 @@ function Work({ onOpen }) {
       ],
     },
     {
-      n: '04', year: '2025—',
+      n: '05', year: '2025—',
       title: '로그 분석기', en: 'LogWise',
       kind: '회사 · 영인터내셔널 · AI 페어 코딩',
       live: true,
@@ -348,7 +372,7 @@ function Work({ onOpen }) {
       ],
     },
     {
-      n: '05', year: '2026',
+      n: '06', year: '2026',
       title: '루나운세', en: 'LunaFortune',
       kind: '1인 개발 · Mobile + Web',
       desc: 'AI 기반 타로 · 사주 · 점성술 종합 운세 앱. 기획부터 디자인, 개발, AdMob 위치 최적화, Google Play 비공개 테스트, 프로덕션 출시까지 1인으로 진행했습니다. Next.js + Supabase 웹 버전도 함께 운영합니다.',
@@ -383,7 +407,7 @@ function Work({ onOpen }) {
       featured: true,
     },
     {
-      n: '06', year: '2025—',
+      n: '07', year: '2025—',
       title: '키오스크 웹앱', en: 'Kiosk Web Apps',
       kind: '회사 · 영인터내셔널 (재직 중)',
       live: true,
@@ -410,7 +434,7 @@ function Work({ onOpen }) {
       ],
     },
     {
-      n: '07', year: '2025—',
+      n: '08', year: '2025—',
       title: 'ReceiptFlow', en: 'LedgerFlow ERP',
       kind: '개인 · AI 페어 코딩 · 진행 중',
       live: true,
@@ -428,7 +452,7 @@ function Work({ onOpen }) {
       ],
     },
     {
-      n: '08', year: '2025.05',
+      n: '09', year: '2025.05',
       title: '코코월드', en: 'cocoworld',
       kind: '팀 프로젝트 · 풀스택 · 2025.04.28 — 05.21',
       desc: '추억 속 미니홈피를 현대 기술로 재해석. 다이어리(react-calendar), 미니룸 커스터마이징(react-dnd), JWT 인증, 결제 연동, AWS EC2 배포까지 구현한 부트캠프 대상 수상작.',
@@ -474,7 +498,7 @@ function Work({ onOpen }) {
       ],
     },
     {
-      n: '09', year: '2025.04',
+      n: '10', year: '2025.04',
       title: '소개팅 앱', en: 'Pet Friends',
       kind: '팀 프로젝트 · 풀스택 · 기여도 80%',
       desc: 'GPS · AI 기반 반려동물 친구 매칭 서비스. 2025.03.31 — 04.25 협업, AWS 배포 완료.',
@@ -602,6 +626,34 @@ function Cover({ name }) {
         <div className="absolute bottom-5 left-5 right-5 flex items-end justify-between">
           <div className="font-serif serif-italic text-paper text-2xl">Luna,</div>
           <div className="font-mono text-[10px] text-paper opacity-60 tracking-widest">FORTUNE.APP</div>
+        </div>
+      </div>
+    );
+  }
+  if (name === 'touch') {
+    return (
+      <div className="absolute inset-0 flex items-center justify-center">
+        <div className="relative w-36 md:w-44">
+          <div className="bg-paper rounded-lg shadow-[0_2px_24px_rgba(0,0,0,0.06)] p-3 aspect-[3/4] flex flex-col">
+            <div className="flex items-center gap-1.5 mb-2">
+              <div className="w-1.5 h-1.5 rounded-full bg-accent"></div>
+              <div className="font-mono text-[7px] text-ink2 tracking-widest">TOUCH · KIOSK</div>
+            </div>
+            <div className="grid grid-cols-2 gap-1.5 flex-1">
+              {[0,1,2,3].map((i) => (
+                <div key={i} className={`rounded-[3px] ${i === 1 ? 'bg-accent' : 'bg-ink2 opacity-15'}`}></div>
+              ))}
+            </div>
+            <div className="mt-2 h-1.5 rounded bg-ink2 opacity-20"></div>
+          </div>
+          <div className="absolute" style={{ right: '20%', top: '46%' }}>
+            <div className="w-5 h-5 rounded-full border-2 border-accent opacity-70"></div>
+            <div className="absolute inset-0 m-auto w-2 h-2 rounded-full bg-accent"></div>
+          </div>
+        </div>
+        <div className="absolute bottom-5 left-5 right-5 flex items-end justify-between">
+          <div className="font-serif serif-italic text-ink text-2xl">Kiosk,</div>
+          <div className="font-mono text-[10px] text-mute tracking-widest">NEW · BUILD</div>
         </div>
       </div>
     );
